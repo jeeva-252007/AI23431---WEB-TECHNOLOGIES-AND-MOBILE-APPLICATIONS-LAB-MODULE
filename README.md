@@ -1,0 +1,2 @@
+# AI23431---WEB-TECHNOLOGIES-AND-MOBILE-APPLICATIONS-LAB-MODULE
+AI23431 – Web Technologies and Mobile Applications Lab. This repository contains all lab experiments, practical programs, and source codes developed using HTML, CSS, JavaScript, Java Servlets, and Android Studio. It includes program implementations, outputs, and practical exercises to demonstrate web development and mobile application concepts.
